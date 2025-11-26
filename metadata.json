@@ -1,0 +1,5 @@
+{
+  "name": "Currency Verifier AI",
+  "description": "Upload an image of a currency note to analyze its authenticity using Gemini AI. Detects visible security features and provides an assessment.",
+  "requestFramePermissions": []
+}
